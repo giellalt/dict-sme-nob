@@ -46,6 +46,25 @@
    </e>
    <e>
       <lg>
+         <l nr="PlT" pos="N">loahppážat</l>
+      </lg>
+      <mg>
+         <tg xml:lang="nob">
+            <t t_type="phrase">trettendedag jul</t>
+            <t pos="N">helligtrekongersdag</t>
+            <xg>
+               <x>Loahppážat leat ođđajagimánu 6. beaivve.</x>
+               <xt>Trettendedag jul er 6. januar.</xt>
+            </xg>
+            <xg>
+               <x>Juovllat bistet juovlaruohtas loahppážiidda.</x>
+               <xt>Jula varer fra julaften til trettendedag jul.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
          <l nr="PlT" pos="N">gállagasdolat</l>
       </lg>
       <mg>
@@ -105,6 +124,34 @@
       <mg>
          <tg xml:lang="nob">
             <t pos="N">folkevandring</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="N">sávzzanáhkki</l>
+      </lg>
+      <mg>
+         <tg xml:lang="nob">
+            <t pos="N">saueskinn</t>
+            <xg>
+               <x> Mun lean ráhkadeamen roavggu sávzzanáhkis.</x>
+               <xt>Jeg holder på å lage skinnfell av saueskinn.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="N">guovžžanáhkki</l>
+      </lg>
+      <mg>
+         <tg xml:lang="nob">
+            <t pos="N">bjørneskinn</t>
+            <xg>
+               <x>Guovžžanáhkki lea hui divrras.</x>
+               <xt>Bjørneskinn er veldig dyrt.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -33049,6 +33096,24 @@
       <mg>
          <tg xml:lang="nob">
             <t pos="N">vintersolverv</t>
+            <xg>
+               <x>Dán jagi lea dálvejorggáldat juovlamánu 21. beaivvi.</x>
+               <xt>I år er vintersolver 21. desember.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="N">jábijorggáldat</l>
+      </lg>
+      <mg>
+         <tg xml:lang="nob">
+            <t pos="N">vintersolverv</t>
+            <xg>
+               <x>Dán jagi lea jábijorggáldat juovlamánu 21. beaivvi.</x>
+               <xt>I år er vintersolver 21. desember.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -33679,6 +33744,10 @@
             <xg>
                <x>juovlaruohtta</x>
                <xt>julaften</xt>
+            </xg>
+            <xg>
+               <x>Juovllat bistet juovlaruohtas loahppážiidda.</x>
+               <xt>Jula varer fra julaften til trettendedag jul.</xt>
             </xg>
          </tg>
       </mg>
@@ -53672,6 +53741,10 @@
       <mg>
          <tg xml:lang="nob">
             <t pos="N">tingrett</t>
+            <xg>
+               <x>Diggeriekti celkkii duomu árbeáššis.</x>
+               <xt>Tingretten avsa dom i arvesaken.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -193252,6 +193325,14 @@
       <mg>
          <tg xml:lang="nob">
             <t pos="N">dom</t>
+            <xg>
+               <x>Diggeriekti celkkii duomu árbeáššis.</x>
+               <xt>Tingretten avsa dom i arvesaken.</xt>
+            </xg>
+            <xg>
+               <x>guoddalit duomu</x>
+               <xt>anke dommen</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -202781,6 +202862,18 @@
          <tg xml:lang="nob">
             <re x="fad">verdi i penger</re>
             <t pos="N">pris</t>
+            <xg>
+               <x>Osten dán biilla buori haddái.</x>
+               <xt>Jeg kjøpte denne bilen til en god pris.</xt>
+            </xg>
+            <xg>
+               <x>vuollegis haddi</x>
+               <xt>lav pris</xt>
+            </xg>
+            <xg>
+               <x>alla haddi</x>
+               <xt>høy pris</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -203396,6 +203489,18 @@
       <mg>
          <tg xml:lang="nob">
             <t pos="N">julaften</t>
+            <xg>
+               <x>Máŋggas mannet girkui juovlaruohta.</x>
+               <xt>Mange går i kirka på julaften.</xt>
+            </xg>
+            <xg>
+               <x>Illudan juovlaruhttii.</x>
+               <xt>Jeg gleder meg til julaften.</xt>
+            </xg>
+            <xg>
+               <x>Juovllat bistet juovlaruohtas loahppážiidda.</x>
+               <xt>Jula varer fra julaften til trettendedag jul.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
