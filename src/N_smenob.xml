@@ -222,6 +222,10 @@
       <mg>
          <tg xml:lang="nob">
             <t pos="N">lammekjøtt</t>
+            <xg>
+               <x>Olbmot borret olu lábbábierggu čakčat.</x>
+               <xt>Folk spiser mye lammekjøtt på høsten.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -11670,7 +11674,7 @@
          <tg xml:lang="nob">
             <t pos="N">filmskapning</t>
             <xg>
-               <x src="S. B. Johansen 2010: Sárá beaivegirji s. 21.">... dakkár ilgadis olmmošlágan filbmasivdnádus, mii
+               <x src="S. B. Johansen 2010: Sárá beaivegirji s. 21.">... dakkár ilgadis olbmolágan filbmasivdnádus, mii
                lea eambbo robohtalágan go olbmolágan.</x>
                <xt src="S. B. Johansen 2010: Saras dagbok s. 19.">... en sånn ekkel menneskelignende greie som er på
                film, som er mer robot enn menneske.</xt>
@@ -15072,6 +15076,10 @@
       <mg>
          <tg xml:lang="nob">
             <t pos="N">utescene</t>
+            <xg>
+               <x>Konsearta dollo olgolávddis.</x>
+               <xt>Konserten avholdes på utescenen.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -22986,6 +22994,24 @@
       <mg>
          <tg xml:lang="nob">
             <t pos="N">vinterklesplagg</t>
+            <xg>
+               <x>Diet lea assás dálvebivttas!</x>
+               <xt>Det der er et tykt vinterklesplagg!</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="N">dálvegárvu</l>
+      </lg>
+      <mg>
+         <tg xml:lang="nob">
+            <t pos="N">vinterklesplagg</t>
+            <xg>
+               <x>Diet lea buorre dálvegárvu!</x>
+               <xt>Det der er godt vinterklesplagg!</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -23461,6 +23487,10 @@
       <mg>
          <tg xml:lang="nob">
             <t pos="N">urbefolkning</t>
+            <xg>
+               <x>Sámit leat Suoma, Norgga ja Ruoŧa eamiálbmot.</x>
+               <xt>Samene er Finlands, Norges og Sveriges urbefolkning.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -25791,6 +25821,10 @@
       <mg>
          <tg xml:lang="nob">
             <t pos="N">sommerklesplagg</t>
+            <xg>
+               <x>Cokka fal geassebiktasiid go lea ná báhkka!</x>
+               <xt>Ta på deg sommerklær når det er så varmt!</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -28126,6 +28160,14 @@
       <mg>
          <tg xml:lang="nob">
             <t pos="N">bildebok</t>
+            <xg>
+               <x>Lea aitto almmuhuvvon ođđa sámi govvagirji mánáide.</x>
+               <xt>Det der nettopp utgitt en ny bildebok for barn.</xt>
+            </xg>
+            <xg>
+               <x>Historjásearvi lea almmuhan govvagirjji.</x>
+               <xt>Historielaget har utgitt en bildebok.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -32059,6 +32101,10 @@
       <mg>
          <tg xml:lang="nob">
             <t pos="N">nattdrakt</t>
+            <xg>
+               <x>Mánná cokkai idjabiktasa.</x>
+               <xt>Barnet kledde på seg nattdrakt.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -33792,6 +33838,14 @@
       <mg>
          <tg xml:lang="nob">
             <t pos="N">julestjerne</t>
+            <xg>
+               <x>Juovlanásti báittii šearradit almmis.</x>
+               <xt>Julestjerna skinte klart på himmelen.</xt>
+            </xg>
+            <xg>
+               <x>Gávppis vuvdet juovlanásttiid ovdal juovllaid.</x>
+               <xt>I butikken selger de julestjerner før jul.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -36164,6 +36218,10 @@
       <mg>
          <tg xml:lang="nob">
             <t pos="N">scene</t>
+            <xg>
+               <x>Konsearttas besset mánát lávdái.</x>
+               <xt>På konserten får barna komme på scenen.</xt>
+            </xg>
          </tg>
       </mg>
       <mg>
@@ -47463,6 +47521,10 @@
       <mg>
          <tg xml:lang="nob">
             <t pos="N">urbefolkning</t>
+            <xg>
+               <x>Sámit leat Suoma, Norgga ja Ruoŧa álgoálbmot.</x>
+               <xt>Samene er Finlands, Norges og Sveriges urbefolkning.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -49084,7 +49146,22 @@
       <mg>
          <tg xml:lang="nob">
             <t t_type="phrase">liten reinflokk</t>
+            <xg>
+               <x>Vuomis lea čora.</x>
+               <xt>I skogslandet er en liten reinflokk.</xt>
+            </xg>
          </tg>
+         <tg xml:lang="nob">
+            <t t_type="phrase">flokk av dyr eller mennesker</t>
+            <xg>
+               <x>Lea spiinniid luonddus vánddardit čoran.</x>
+               <xt>Det hører til grisenes natur å vandre i flokk.</xt>
+            </xg>
+             <xg>
+               <x>Maŋŋá čuoččui olles čora journalisttat su birra.</x>
+               <xt>Etterpå sto det en flokk av journalister om henne.</xt>
+            </xg>
+        </tg>
       </mg>
    </e>
    <e>
@@ -58881,6 +58958,10 @@
       <mg>
          <tg xml:lang="nob">
             <t t_type="phrase">samisk musikk</t>
+            <xg>
+               <x>Son lea okta sámemusihka stuorámus násttiin.</x>
+               <xt>Hun er en av samisk musikks største stjerner.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -88537,6 +88618,10 @@
       <mg>
          <tg xml:lang="nob">
             <t pos="N">kirkemusikk</t>
+            <xg>
+               <x>Girkus organista čuojaha girkomusihka.</x>
+               <xt>I kirken spiller organisten kirkemusikk.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -145317,6 +145402,10 @@
       <mg>
          <tg xml:lang="nob">
             <t pos="N">læringsplattform</t>
+            <xg>
+               <x>Lea buorre oahpástuvvat oahppanlávddiin dakkaviđe go lea álgán gursii.</x>
+               <xt>Det er bra å bli kjent med læringsplattformen straks man har begynt på kurset.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -166083,6 +166172,10 @@
       <mg>
          <tg xml:lang="nob">
             <t pos="N">bokliste</t>
+            <xg>
+               <x>Girjelistui leat lasihuvvon maiddái sámegielat girjjit.</x>
+               <xt>Til boklista er det lagt til også samiske bøker.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -194245,6 +194338,10 @@
       <mg>
          <tg xml:lang="nob">
             <t pos="N">gudstjeneste</t>
+            <xg>
+               <x>Juohke sotnabeaivve ipmilbálvalus.</x>
+               <xt>Hver søndag er det gudstjeneste.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -196594,8 +196691,16 @@
       <mg>
          <tg xml:lang="nob">
             <t pos="N">lam</t>
+            <xg>
+               <x>Láppis meahku.</x>
+               <xt>Lammet breker.</xt>
+            </xg>
          </tg>
       </mg>
+      <ig>
+         <i>lodji dego láppis</i>
+         <it>tam som et lam</it>
+      </ig>
    </e>
    <e>
       <lg freq="978">
@@ -200211,6 +200316,32 @@
                <x>Guovža rohku.</x>
                <xt>Bjørnen brøler.</xt>
             </xg>
+            <xg>
+               <x>Guovža lea čakčat roggan alcces bieju.</x>
+               <xt>Bjørnen har på høsten gravd seg et hi.</xt>
+            </xg>
+            <xg>
+               <x>Guovža oađđá liegga biejustis.</x>
+               <xt>Bjørnen sover i sitt lune hi.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <ig>
+         <i>Ale guovžža náhki vuovdde, ovdalgo guovžža leat goddán.</i>
+         <it>Ikke selg bjørnens skinn før du har drept den.</it>
+      </ig>
+   </e>
+   <e>
+      <lg>
+         <l pos="N">guovžaáddjá</l>
+      </lg>
+      <mg>
+         <tg xml:lang="nob">
+            <t pos="N">bamsefar</t>
+            <xg>
+               <x>Guovžaáddjá lea lihkkan árrat dán jagi.</x>
+               <xt>Bamsefar har våknet tidlig i år.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -202516,6 +202647,10 @@
       <mg>
          <tg xml:lang="nob">
             <t pos="N">kirke</t>
+            <xg>
+               <x>Girkus lea juohke sotnabeaivve lea ipmilbálvalus.</x>
+               <xt>I kirka er det gudstjeneste hver søndag.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -203701,6 +203836,10 @@
       <mg>
          <tg xml:lang="nob">
             <t pos="N">julenisse</t>
+            <xg>
+               <x>Juovlastálus lea sáhpánráidu.</x>
+               <xt>Julenissen har en museraide.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -204669,6 +204808,18 @@
       <mg>
          <tg xml:lang="nob">
             <t pos="N">musikk</t>
+            <xg>
+               <x>Guldalan musihka.</x>
+               <xt>Jeg lytter til musikk.</xt>
+            </xg>
+            <xg>
+               <x>Doppe gullo musihkka.</x>
+               <xt>Der borte høres musikk.</xt>
+            </xg>
+             <xg>
+               <x>Dán musihkkii lea váttis dánset.</x>
+               <xt>Til denne musikken er det vanskelig å danse.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -205690,6 +205841,14 @@
       <mg>
          <tg xml:lang="nob">
             <t pos="N">sølv</t>
+            <xg>
+               <x>Son vuittii silbba.</x>
+               <xt>Han vant sølv.</xt>
+            </xg>
+            <xg>
+               <x>Gonagasa árvomedálja silbbas</x>
+               <xt>Kontens fortjenstemedalje i sølv</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -211248,8 +211407,20 @@
       <mg>
          <tg xml:lang="nob">
             <t pos="N">søvn</t>
+            <xg>
+               <x>Fargga son lei gorgŋen nagirvárrái.</x>
+               <xt>Like etter så sovnet hun.</xt>
+            </xg>
          </tg>
       </mg>
+      <ig>
+         <i>Nagir lea buoremus dálkkas.</i>
+         <it>Søvn er den beste medisin.</it>
+      </ig>
+      <ig>
+         <i>Nahkárat eai rohtte.</i>
+         <it>Søvnen kommer ikke.</it>
+      </ig>
    </e>
    <e>
       <lg freq="2">
@@ -213105,11 +213276,19 @@
             <t pos="N">eiendel</t>
             <t pos="N">skatt</t>
             <t pos="N">verdi</t>
+            <xg>
+               <x>Son čohkkii iežas dávviriid.</x>
+               <xt>Han samlet eiendelene sine.</xt>
+            </xg>
          </tg>
       </mg>
       <mg>
          <tg xml:lang="nob">
             <t pos="N" src="fad">gjenstand</t>
+            <xg>
+               <x>Museas leat eanet go 2000 sámi dávvira.</x>
+               <xt>På museet er det mer enn 2000 samiske gjenstander.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -222030,6 +222209,10 @@
       <mg>
          <tg xml:lang="nob">
             <t pos="N">kostyme</t>
+            <xg>
+               <x>Skuvlateáhter dárbbaša lávdebiktasiid.</x>
+               <xt>Skoleteateret trenger kostymer.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -272230,11 +272413,29 @@
    </e>
    <e>
       <lg>
+         <l pos="N">silbaduojár</l>
+      </lg>
+      <mg>
+         <tg xml:lang="nob">
+            <t pos="N">sølvsmed</t>
+            <xg>
+               <x>Dán guovllus eai leat šat nu galle silbaduojárat.</x>
+               <xt>I dette området er det ikke lenger så mange sølvsmeder.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
          <l pos="N">silbačeahppi</l>
       </lg>
       <mg>
          <tg xml:lang="nob">
             <t pos="N">sølvsmed</t>
+            <xg>
+               <x>Dán guovllus eai leat šat nu galle silbačeahpit.</x>
+               <xt>I dette området er det ikke lenger så mange sølvsmeder.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
