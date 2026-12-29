@@ -1524,6 +1524,10 @@
          <tg xml:lang="nob">
             <t pos="N">bordtennis</t>
             <t pos="N">pingpong</t>
+            <xg>
+               <x>speallat beavdetennisa</x>
+               <xt>spille bordtennis</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -2325,6 +2329,10 @@
       <mg>
          <tg xml:lang="nob">
             <t pos="N">færøying</t>
+            <xg>
+               <x>Mun háleštin fearsuolohasain.</x>
+               <xt>Jeg snakket med en færøying.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -3658,6 +3666,14 @@
       <mg>
          <tg xml:lang="nob">
             <t pos="N">alen</t>
+            <xg>
+               <x>Norggas állan vástidii 62,75 cm.</x>
+               <xt>I Norge tilsvarte en alen 62,75 cm.</xt>
+            </xg>
+            <xg>
+               <x>viđa állana guhkkosaš</x>
+               <xt>fem alen lang</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -3726,6 +3742,10 @@
             <xg>
                <x>Álgogeasi beaivvit vásse johtilit.</x>
                <xt>Dagene gikk fort på forsommeren.</xt>
+            </xg>
+            <xg>
+               <x>Kursa loahpahuvvo easkka álgogeasi.</x>
+               <xt>Kurset avsluttes først på forsommeren.</xt>
             </xg>
          </tg>
       </mg>
@@ -7080,6 +7100,10 @@
       <mg>
          <tg xml:lang="nob">
             <t pos="N">nettbrett</t>
+            <xg>
+               <x>Dihtordulbosa stivre guoskanšearpmain.</x>
+               <xt>Nettbrettet styrer man med berøringsskjerm.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -8279,6 +8303,10 @@
       <mg>
          <tg xml:lang="nob">
             <t pos="N">meningsmåling</t>
+            <xg>
+               <x>oaiviliskkadallan ovdal válggaid</x>
+               <xt>meningsmåling før valg</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -11073,6 +11101,10 @@
       <mg>
          <tg xml:lang="nob">
             <t pos="N">småfuglunge</t>
+            <xg>
+               <x>Cizáščivggat civket.</x>
+               <xt>Fugleungene kvitrer.</xt>
+            </xg>
             <xg>
                <x>Lohká iežas dovdat dego cizáščivga mii lea oahppamin girdit.</x>
                <xt>Han sier at han føler seg som en småfuglunge som lærer seg å fly.</xt>
@@ -16499,6 +16531,10 @@
       <mg>
          <tg xml:lang="nob">
             <t pos="N">overleppe</t>
+            <xg>
+               <x>Badjebaksamis lea hávvi.</x>
+               <xt>Det er et sår på overleppa.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -16509,6 +16545,10 @@
       <mg>
          <tg xml:lang="nob">
             <t pos="N">underleppe</t>
+            <xg>
+               <x>Vuolleebaksamis lea hávvi.</x>
+               <xt>Det er et sår på underleppa.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -17347,7 +17387,11 @@
       </lg>
       <mg>
          <tg xml:lang="nob">
-            <t pos="N">skei</t>
+            <t pos="N">skje</t>
+            <xg>
+               <x>Mun gaccan máli basttiin.</x>
+               <xt>Jeg spiser suppe med skje.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -17379,6 +17423,24 @@
       <mg>
          <tg xml:lang="nob">
             <t pos="N">leppe</t>
+            <xg>
+               <x>badjebavssa ja vuollebavssa</x>
+               <xt>overleppe og underleppe</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="N">ballin</l>
+      </lg>
+      <mg>
+         <tg xml:lang="nob">
+            <t t_type="expl">hammer som brukes med samisk seremonitromme</t>
+            <xg>
+               <x>Ballima duddjo čoarvvis.</x>
+               <xt>Ballin lages av horn.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -17548,6 +17610,14 @@
       <ig>
          <i>dego idja ja beaivi</i>
          <it>som natt og dag</it>
+      </ig>
+      <ig>
+         <i>Eai beaivvit leat badjálaga, muhto maŋŋálaga.</i>
+         <it>Dagene er ikke oppå hverandre, men etter hverandre. (ta en dag av gangen)</it>
+      </ig>
+      <ig>
+         <i>Ii idja nu guhkki ahte beaivi ii boađe.</i>
+         <it>Natta er ikke så lang at dagen ikke kommer.</it>
       </ig>
    </e>
    <e>
@@ -17952,12 +18022,30 @@
       </mg>
    </e>
    <e>
+      <lg>
+         <l pos="N">beassášlohpi</l>
+      </lg>
+      <mg>
+         <tg xml:lang="nob">
+            <t pos="N">påskeferie</t>
+            <xg>
+               <x>Oahppit illudit beassášlohpái.</x>
+               <xt>Elevene gleder seg til påskeferien.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
       <lg freq="37">
          <l pos="N">beassášluopmu</l>
       </lg>
       <mg>
          <tg xml:lang="nob">
             <t pos="N">påskeferie</t>
+            <xg>
+               <x>Oahppit illudit beassášlupmui.</x>
+               <xt>Elevene gleder seg til påskeferien.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -18159,6 +18247,14 @@
             <xg>
                <x>Buresboahtin beavdái!</x>
                <xt>Velkommen til bords!</xt>
+            </xg>
+            <xg>
+               <x>čohkkát seamma beavddis</x>
+               <xt>sitte ved samme bord</xt>
+            </xg>
+            <xg>
+               <x>várret beavddi</x>
+               <xt>reservere bord</xt>
             </xg>
          </tg>
       </mg>
@@ -19711,6 +19807,10 @@
       <mg>
          <tg xml:lang="nob">
             <t pos="N">klesbutikk</t>
+            <xg>
+               <x>Moai finaime bivttasgávppis.</x>
+               <xt>Vi to var innom klesbutikken.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -25534,6 +25634,10 @@
          <tg xml:lang="nob">
             <t pos="N">vei</t>
             <t pos="N">veg</t>
+            <xg>
+               <x>rasttildit geainnu</x>
+               <xt>krysse vegen</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -25975,6 +26079,14 @@
       <ig>
          <i>Čálli giehta ollá guhkás.</i>
          <it>En skrivende hånd når langt.</it>
+      </ig>
+      <ig>
+         <i>Addi/Geigi gieđas ii goassige noga</i>
+         <it>Det tar aldri slutt i en givende hand.</it>
+      </ig>
+      <ig>
+         <i>Dat gii uhccán suhká, sus leat rašit gieđat.</i>
+         <it>Den som ror lite, har veike hender.</it>
       </ig>
    </e>
    <e>
@@ -29723,6 +29835,18 @@
       <mg>
          <tg xml:lang="nob">
             <t pos="N">katt</t>
+            <xg>
+               <x>Nubbi gáhttu njávgu, ja nubbi botná.</x>
+               <xt>Den ene katta mjauer, og den andre maler.</xt>
+            </xg>
+            <xg>
+               <x>Gáhttu goarjada soffás.</x>
+               <xt>Katta ligger sammenkrøket i sofaen.</xt>
+            </xg>
+            <xg>
+               <x>Gáhttu čuohká mielkki.</x>
+               <xt>Katta lepjer melk.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -36526,6 +36650,7 @@
       <mg>
          <tg xml:lang="nob">
             <t pos="N">reinkalv</t>
+            <t t_type="phrase">kalv av hjortedyr</t>
             <xg>
                <x>Miesit ruvget.</x>
                <xt>Reinkalvene grynter.</xt>
@@ -46841,6 +46966,10 @@
                <x>Son árbii ádjástis olu ruđa.</x>
                <xt>Hun arvet mye penger fra bestefaren sin.</xt>
             </xg>
+            <xg>
+               <x>Áddjá viežžá áddjubis mánáidgárddis.</x>
+               <xt>Bestefar henter barnebarnet sitt i barnehagen.</xt>
+            </xg>
          </tg>
       </mg>
       <mg>
@@ -51611,6 +51740,10 @@
       <mg>
          <tg xml:lang="nob">
             <t pos="N">nattbord</t>
+            <xg>
+               <x>Girji lea seaŋgabeavddáža alde.</x>
+               <xt>Boka er på nattbordet.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -51635,6 +51768,10 @@
             <xg>
                <x>Soffá guoras lea unna beavddáš.</x>
                <xt>Ved siden av sofaen er det et lite bord.</xt>
+            </xg>
+            <xg>
+               <x>Girji lea beavddáža alde.</x>
+               <xt>Boka er på det lille bordet.</xt>
             </xg>
          </tg>
       </mg>
@@ -114769,6 +114906,10 @@
       <mg>
          <tg xml:lang="nob">
             <t pos="N">islending</t>
+            <xg>
+               <x>Dovddan máŋgga islándalačča.</x>
+               <xt>Jeg kjenner mange islendinger.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -114809,6 +114950,10 @@
       <mg>
          <tg xml:lang="nob">
             <t t_type="phrase">person fra Kautokeino</t>
+            <xg>
+               <x>Dovddan máŋgga guovdageaidnulačča.</x>
+               <xt>Jeg kjenner mange fra Kautokeino.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -114995,6 +115140,10 @@
       <mg>
          <tg xml:lang="nob">
             <t pos="N">portugiser</t>
+            <xg>
+               <x>Dovddan máŋgga portugálalačča.</x>
+               <xt>Jeg kjenner mange portugisere.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -115015,6 +115164,10 @@
       <mg>
          <tg xml:lang="nob">
             <t pos="N">ire</t>
+            <xg>
+               <x>Dovddan máŋgga irlándalačča.</x>
+               <xt>Jeg kjenner mange irere.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -115025,6 +115178,10 @@
       <mg>
          <tg xml:lang="nob">
             <t pos="N">engelskmann</t>
+            <xg>
+               <x>Dovddan máŋgga englándalačča.</x>
+               <xt>Jeg kjenner mange engelskmenn.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -118944,6 +119101,10 @@
       <mg>
          <tg xml:lang="nob">
             <t pos="N">budsjettår</t>
+            <xg>
+               <x>Doarjjaruđaid sáhttá sirdit maŋit bušeahttajahkái.</x>
+               <xt>Støtten kan man flytte til påfølgende budsjettår.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -178832,8 +178993,8 @@
             <t pos="N">mobil</t>
             <t pos="N">mobiltelefon</t>
             <xg>
-               <x>giehtatelefovdna čuodjá</x>
-               <xt>mobilen ringer</xt>
+               <x>Giehtatelefovdna čuodjá.</x>
+               <xt>Mobiltelefonen ringer.</xt>
             </xg>
          </tg>
       </mg>
@@ -182269,6 +182430,10 @@
          <tg xml:lang="nob">
             <re>redskap til å veie med</re>
             <t pos="N">vekt</t>
+            <xg>
+               <x>vihkket dan viehkagiin</x>
+               <xt>veie den med vekt</xt>
+            </xg>
             <xg>
                <x>Viehkat lea okta horoskohpa nástegovain.</x>
                <xt>Vekten er et av stjernetegnene i horoskop.</xt>
@@ -192929,6 +193094,10 @@
                <x>Konferánsa álgá bearjadaga.</x>
                <xt>Konferansen starter på fredag.</xt>
             </xg>
+            <xg>
+               <x>Son ii bargga bearjadagaid.</x>
+               <xt>Hun arbeider ikke på fredager.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -200343,6 +200512,10 @@
                <x>Su riegádanbeaivi lea borgemánu 27. beaivvi.</x>
                <xt>Fødselsdagen hans er 27. august.</xt>
             </xg>
+            <xg>
+               <x>Festivála lágiduvvo borgemánus.</x>
+               <xt>Festivalen arrangeres i august.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -200772,6 +200945,10 @@
             <xg>
                <x>Su riegádanbeaivi lea cuoŋománu 29. beaivvi.</x>
                <xt>Fødselsdagen hans er 29. april.</xt>
+            </xg>
+            <xg>
+               <x>Festivála lágiduvvo cuoŋománus.</x>
+               <xt>Festivalen arrangeres i april.</xt>
             </xg>
          </tg>
       </mg>
@@ -202088,6 +202265,10 @@
                <x>Su riegádanbeaivi lea geassemánu 18. beaivvi.</x>
                <xt>Fødselsdagen hennes er 18. juni.</xt>
             </xg>
+            <xg>
+               <x>Festivála lágiduvvo geassemánus.</x>
+               <xt>Festivalen arrangeres i juni.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -202410,6 +202591,10 @@
                <x>Su riegádanbeaivi lea golggotmánu 18. beaivvi.</x>
                <xt>Fødselsdagen hans er 18. oktober.</xt>
             </xg>
+            <xg>
+               <x>Festivála lágiduvvo golggotmánus.</x>
+               <xt>Festivalen arrangeres i oktober.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -202608,6 +202793,10 @@
             <xg>
                <x>Su riegádanbeaivi lea guovvamánu 15. beaivvi.</x>
                <xt>Fødselsdagen hennes er 15. februar.</xt>
+            </xg>
+            <xg>
+               <x>Festivála lágiduvvo guovvamánus.</x>
+               <xt>Festivalen arrangeres i februar.</xt>
             </xg>
          </tg>
       </mg>
@@ -204352,6 +204541,10 @@
                <x>Su riegádanbeaivi lea miessemánu 5. beaivvi.</x>
                <xt>Fødselsdagen hans er 5. mai.</xt>
             </xg>
+            <xg>
+               <x>Festivála lágiduvvo miessemánus.</x>
+               <xt>Festivalen arrangeres i mai.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -204806,6 +204999,10 @@
                <x>Su riegádanbeaivi lea njukčamánu 11. beaivvi.</x>
                <xt>Fødselsdagen hennes er 11. mars.</xt>
             </xg>
+            <xg>
+               <x>Festivála lágiduvvo njukčamánus.</x>
+               <xt>Festivalen arrangeres i mars.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -205034,6 +205231,10 @@
             <xg>
                <x>Su riegádanbeaivi lea ođđajagemánu 23. beaivvi.</x>
                <xt>Fødselsdagen hans er 23. januar.</xt>
+            </xg>
+            <xg>
+               <x>Festivála lágiduvvo ođđajagimánus.</x>
+               <xt>Festivalen arrangeres i januar.</xt>
             </xg>
          </tg>
       </mg>
@@ -205604,6 +205805,10 @@
             <xg>
                <x>Su riegádanbeaivi lea skábmamánu 2. beaivvi.</x>
                <xt>Fødselsdagen hans er 2. november.</xt>
+            </xg>
+            <xg>
+               <x>Festivála lágiduvvo skábmamánus.</x>
+               <xt>Festivalen arrangeres i november.</xt>
             </xg>
          </tg>
       </mg>
@@ -206879,6 +207084,10 @@
             <xg>
                <x>Su riegádanbeaivi lea čakčamánu 9. beaivvi.</x>
                <xt>Fødselsdagen hans er 9. september.</xt>
+            </xg>
+            <xg>
+               <x>Festivála lágiduvvo čakčamánus.</x>
+               <xt>Festivalen arrangeres i september.</xt>
             </xg>
          </tg>
       </mg>
@@ -208650,6 +208859,10 @@
             <xg>
                <x>Sus álgá bargobeaivi juohke iđida diibmu 0600:s.</x>
                <xt>Arbeidsdagen hennes starter kl. 0600 hver morgen.</xt>
+            </xg>
+            <xg>
+               <x>Mii vástidit guovtti bargobeaivvi siste.</x>
+               <xt>Vi svarer inne to arbeidsdager.</xt>
             </xg>
          </tg>
       </mg>
@@ -211469,8 +211682,8 @@
          <tg xml:lang="nob">
             <t pos="N">mobiltelefon</t>
             <xg>
-               <x>mobiilatelefovdna čuodjá</x>
-               <xt>mobilen ringer</xt>
+               <x>Mobiilatelefovdna čuodjá.</x>
+               <xt>Mobiltelefonen ringer.</xt>
             </xg>
          </tg>
       </mg>
@@ -212979,8 +213192,16 @@
          <tg xml:lang="nob">
             <t pos="N">tommel</t>
             <xg>
+               <x>Mánná njammá bealggi.</x>
+               <xt>Barnet suger på tommelen.</xt>
+            </xg>
+            <xg>
                <x>Bealgi bohtanii.</x>
                <xt>Tommelen hovnet opp.</xt>
+            </xg>
+            <xg>
+               <x>Doala dan čuvddi ja bealggi gaskkas!</x>
+               <xt>Hold den mellom pekefinger og tommel!</xt>
             </xg>
             <xg>
                <x>Moai johte aivve belggiin.</x>
@@ -219368,6 +219589,16 @@
    </e>
    <e>
       <lg>
+         <l pos="N">reiveniibi</l>
+      </lg>
+      <mg>
+         <tg xml:lang="nob">
+            <t pos="N">brevåpner</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
          <l pos="N">breavaniibi</l>
       </lg>
       <mg>
@@ -219378,11 +219609,29 @@
    </e>
    <e>
       <lg>
+         <l pos="N">reiveviehkat</l>
+      </lg>
+      <mg>
+         <tg xml:lang="nob">
+            <t pos="N">brevvekt</t>
+            <xg>
+               <x>vihkket dan reiveviehkagiin</x>
+               <xt>veie den med brevvekt</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
          <l pos="N">breavaviehkat</l>
       </lg>
       <mg>
          <tg xml:lang="nob">
             <t pos="N">brevvekt</t>
+            <xg>
+               <x>vihkket dan breavaviehkagiin</x>
+               <xt>veie den med brevvekt</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -220063,11 +220312,55 @@
    </e>
    <e>
       <lg>
+         <l pos="N">gáhttočivga</l>
+      </lg>
+      <mg>
+         <tg xml:lang="nob">
+            <t pos="N">kattunge</t>
+            <xg>
+               <x>Gáhttočivga čuohká mielkki.</x>
+               <xt>Kattungen lepjer melk.</xt>
+            </xg>
+            <xg>
+               <x>Mánná njávká gáhttočivgga.</x>
+               <xt>Barnet stryker kattungen.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="N">gissičivga</l>
+      </lg>
+      <mg>
+         <tg xml:lang="nob">
+            <t pos="N">kattunge</t>
+            <xg>
+               <x>Gissičivga čuohká mielkki.</x>
+               <xt>Kattungen lepjer melk.</xt>
+            </xg>
+            <xg>
+               <x>Mánná njávká gissičivgga.</x>
+               <xt>Barnet stryker kattungen.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
          <l pos="N">bussáčivga</l>
       </lg>
       <mg>
          <tg xml:lang="nob">
             <t pos="N">kattunge</t>
+            <xg>
+               <x>Bussáčivga čuohká mielkki.</x>
+               <xt>Kattungen lepjer melk.</xt>
+            </xg>
+            <xg>
+               <x>Mánná njávká bussáčivgga.</x>
+               <xt>Barnet stryker kattungen.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -259916,6 +260209,14 @@
                <x>Bussá goarjada soffás.</x>
                <xt>Katta ligger sammenkrøket i sofaen.</xt>
             </xg>
+            <xg>
+               <x>Bussá čuohká mielkki.</x>
+               <xt>Katta lepjer melk.</xt>
+            </xg>
+            <xg>
+               <x>Mánná njávká bussá.</x>
+               <xt>Barnet stryker katta.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -259933,6 +260234,10 @@
             <xg>
                <x>Gissi goarjada soffás.</x>
                <xt>Katta ligger sammenkrøket i sofaen.</xt>
+            </xg>
+            <xg>
+               <x>Gissi čuohká mielkki.</x>
+               <xt>Katta lepjer melk.</xt>
             </xg>
          </tg>
       </mg>
@@ -261456,7 +261761,7 @@
          <tg xml:lang="nob">
             <t pos="N">bussjåfør</t>
             <xg>
-               <x>Son jearai ovtta bussevuoddjis guđe busse fárrui galggai.</x>
+               <x>Son jearai bussevuoddjis guđe busse fárrui galggai.</x>
                <xt>Han spurte en bussjåfør hvilken buss han skulle ta.</xt>
             </xg>
          </tg>

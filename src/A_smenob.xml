@@ -55,8 +55,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="nob">
             <t pos="A">hardfør</t>
             <xg>
-               <x>Jokŋa lea gierdilis muorji mii gierdá vuollegis temperatuvrraid.</x>
-               <xt>Tyttebær er et hardfør bær som tåler lave temperaturer.</xt>
+               <x>Jokŋa lea gierdilis muorji ja gierdá vuollegis temperatuvrraid.</x>
+               <xt>Tyttebær er et hardfør bær og det tåler lave temperaturer.</xt>
             </xg>
          </tg>
       </mg>
@@ -2096,6 +2096,10 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="nob">
             <t pos="A">himmelsk</t>
             <xg>
+               <x>almmálaš Áhčči</x>
+               <xt>den himmelske Far</xt>
+            </xg>
+            <xg>
                <x>Liegga čáhci orru dego almmálaš skeaŋka.</x>
                <xt>Varmt vann virker å være en himmelsk gave.</xt>
             </xg>
@@ -3541,6 +3545,10 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="nob">
             <t pos="A">offentlig</t>
             <t pos="A">offisiell</t>
+            <xg>
+               <x>almmolaš dieđut</x>
+               <xt>offentlig informasjon</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -3551,6 +3559,10 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="nob">
             <t pos="A">energisk</t>
+            <xg>
+               <x>Son lea alvvalaš ja ealas.</x>
+               <xt>Hun er energisk og livlig.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -3568,11 +3580,15 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg freq="68">
-         <l context="bierggas" pos="A">anihahtti</l>
+         <l context="reaidu" pos="A">anihahtti</l>
       </lg>
       <mg>
          <tg xml:lang="nob">
             <t pos="A">brukbar</t>
+            <xg>
+               <x>anihahtti biila</x>
+               <xt>en brukbar bil</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -5867,6 +5883,10 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="nob">
             <t pos="A">høyrøstet</t>
+            <xg>
+               <x>Nisu lea jidnii.</x>
+               <xt>Kvinnen er høyrøstet.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -8002,6 +8022,10 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="nob">
             <t pos="A">flittig</t>
+            <xg>
+               <x>Son lea viššalis luomečoaggi.</x>
+               <xt>Hun er en flittig molteplukker.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -9489,6 +9513,10 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="nob">
             <t pos="A">sein</t>
             <t pos="A">tidkrevende</t>
+            <xg>
+               <x>Nuohttun lea lossa ja áddjás bargu.</x>
+               <xt>Notfiske er tungt og tidkrevende arbeid.</xt>
+            </xg>
             <xg>
                <x>Dát lea buot áddjámus bargu miessemearkumis.</x>
                <xt>Dette er det arbeidet som tar lengst tid under reinmerkinga.</xt>
@@ -13143,6 +13171,10 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="nob">
             <t pos="A">høyhælt</t>
+            <xg>
+               <x>Skuovat leat allajoccagat.</x>
+               <xt>Skoene er høyhælte.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -17911,8 +17943,8 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="nob">
             <t pos="A">såkalt</t>
             <xg>
-               <x>Mearriduvvon lea ahte suodjalus galgá boahtte 15 jagis oastit nu gohčoduvvon pánserbiillaid.</x>
-               <xt>Det er bestemt at forsvaret skal de neste 15 årene kjøpe såkalte panserbiler.</xt>
+               <x>Suodjalus galgá boahtte 15 jagis oastit eanet nu gohčoduvvon pánserbiillaid.</x>
+               <xt>Forsvaret skal de neste 15 årene kjøpe flere såkalte panserbiler.</xt>
             </xg>
          </tg>
       </mg>
@@ -19724,6 +19756,14 @@ For the full license text, see the link above.</lic>
          <tg xml:lang="nob">
             <re>om bekjentskap</re>
             <t pos="A">kjent</t>
+            <xg>
+               <x>oahpes olmmoš</x>
+               <xt>et kjent menneske</xt>
+            </xg>
+            <xg>
+               <x>oahpes báiki</x>
+               <xt>et kjent sted</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -20412,6 +20452,18 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="nob">
             <t pos="A">tung</t>
+            <xg>
+               <x>losimus lávka</x>
+               <xt>den tyngste veska</xt>
+            </xg>
+            <xg>
+               <x>lossa beaivi</x>
+               <xt>en tung dag</xt>
+            </xg>
+            <xg>
+               <x>Nuohttun lea lossa ja áddjás bargu.</x>
+               <xt>Notfiske er tungt og tidkrevende arbeid.</xt>
+            </xg>
          </tg>
       </mg>
    </e>
@@ -22572,6 +22624,10 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="nob">
             <t pos="A">voldsom</t>
+            <xg>
+               <x>alvvus arvi</x>
+               <xt>voldsomt regn</xt>
+            </xg>
          </tg>
       </mg>
    </e>
